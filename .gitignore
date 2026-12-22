@@ -1,0 +1,16 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Gradle
+.gradle/
+build/
+
+# Node
+node_modules/
+dist/
+
+# Local
+.env
+.DS_Store
